@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>太弦谐明健康自评量表</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:"KaiTi","STKaiti","Microsoft Yahei",serif;}
+        body{
+            background-color: #12161c;
+            color: #e6e2d8;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .container{
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #1a2029;
+            border: 1px solid #3a4454;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 0 25px rgba(120,140,170,0.15);
+        }
+        h1{
+            text-align: center;
+            color: #d4b98c;
+            font-size: 24px;
+            margin-bottom: 20px;
+            letter-spacing: 4px;
+        }
+        .guide{
+            background-color: #232b38;
+            border: 1px solid #3a4454;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 25px;
+            color: #c9c2b6;
+        }
+        .part-title{
+            font-size: 19px;
+            color: #d4b98c;
+            margin: 25px 0 15px;
+            border-left: 4px solid #d4b98c;
+            padding-left: 12px;
+        }
+        .item{
+            margin: 20px 0;
+            padding-bottom: 18px;
+            border-bottom: 1px solid #2c3542;
+        }
+        .q-text{
+            margin-bottom: 12px;
+            color: #e6e2d8;
+        }
+        .options{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .option-label{
+            padding: 7px 14px;
+            border: 1px solid #4a5568;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #b8b0a0;
+            transition: all 0.3s;
+        }
+        input[type="radio"]{display: none;}
+        input[type="radio"]:checked + .option-label{
+            background-color: #d4b98c;
+            color: #12161c;
+            border-color: #d4b98c;
+            font-weight: bold;
+        }
+        .submit-btn,.reset-btn{
+            width: 100%;
+            padding: 15px;
+            border-radius: 10px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+            letter-spacing: 2px;
+        }
+        .submit-btn{
+            background-color: #d4b98c;
+            color: #12161c;
+        }
+        .reset-btn{
+            background-color: #2c3542;
+            color: #d4b98c;
+            border:1px solid #d4b98c;
+            margin-bottom:10px;
+        }
+        .result{
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #232b38;
+            border: 1px solid #3a4454;
+            display: none;
+        }
+        .score-text{
+            font-size: 18px;
+            color: #d4b98c;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>太弦谐明健康自评量表</h1>
+        <div class="guide">
+            <strong>指导语：</strong>请评估以下陈述与你在最近两周内真实状态的符合程度。请凭第一感觉选择，无需过多思考。<br>
+            <strong>评分标准：</strong>1=完全不符，2=不太符合，3=一般/不确定，4=比较符合，5=完全符合
+        </div>
+
+        <form id="scaleForm">
+            <div class="part-title">第一部分：基础功能感知</div>
+            <div class="item">
+                <div class="q-text">1.我感到头脑清晰，能迅速做出判断和决定。</div>
+                <div class="options">
+                    <input type="radio" name="q1" id="q1-1" value="1"><label class="option-label" for="q1-1">1完全不符</label>
+                    <input type="radio" name="q1" id="q1-2" value="2"><label class="option-label" for="q1-2">2不太符合</label>
+                    <input type="radio" name="q1" id="q1-3" value="3"><label class="option-label" for="q1-3">3一般</label>
+                    <input type="radio" name="q1" id="q1-4" value="4"><label class="option-label" for="q1-4">4比较符合</label>
+                    <input type="radio" name="q1" id="q1-5" value="5"><label class="option-label" for="q1-5">5完全符合</label>
+                </div>
+            </div>
+            <div class="item">
+                <div class="q-text">2.我对新事物或学习新知识仍抱有好奇心。</div>
+                <div class="options">
+                    <input type="radio" name="q2" id="q2-1" value="1"><label class="option-label" for="q2-1">1完全不符</label>
+                    <input type="ra
